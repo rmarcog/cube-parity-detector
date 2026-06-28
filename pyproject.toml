@@ -1,0 +1,16 @@
+[project]
+name = "flip-detector"
+version = "1.0.0"
+description = "Rubik's Cube flipped-edge / twisted-corner detector"
+requires-python = ">=3.9"
+license = { text = "GPL-3.0-only" }
+
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]
+
+[tool.ruff.format]
+quote-style = "double"
