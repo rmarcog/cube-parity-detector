@@ -1,4 +1,4 @@
-# cube-solver — Rubik's Cube parity detector
+# cube-parity-detector — Rubik's Cube parity detector
 
 A command-line tool that diagnoses physically impossible Rubik's cube states: it
 tells you **which edge or corner piece was inserted incorrectly** after manual
